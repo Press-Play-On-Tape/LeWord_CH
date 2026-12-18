@@ -1,0 +1,17 @@
+{
+  "id": "leword",
+  "title": "LEWORD",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Guess the five-letter word in six tries, in English or French. Green: the right letter in the right place; orange: in the word, somewhere else. Needs the LEWORD folder of word lists on the SD card.",
+  "genre": "Word",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "D-PAD", "action": "Move over the keyboard"},
+    {"control": "A", "action": "Type the letter; delete or enter on the end keys; choose"},
+    {"control": "B", "action": "Delete a letter (hold: give up the word, or clear the statistics)"},
+    {"control": "START / SELECT", "action": "The music menu (hold there: back to the title)"},
+    {"control": "LEFT / RIGHT", "action": "On the title: English, French, statistics, sound"},
+    {"control": "UP / DOWN", "action": "On the title: the statistics, and the sound setting"}
+  ]
+}
